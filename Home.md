@@ -53,4 +53,38 @@ $ curl http://localhost:8000
 ## Apache
 Django app can run on its own but don't use `runserver` for a real site.
 Use Apache and mod_wsgi to get Django into production.
+
+* https://tecadmin.net/install-apache-mod-wsgi-on-ubuntu-18-04-bionic/
 * https://docs.djangoproject.com/en/3.0/howto/deployment/wsgi/modwsgi/
+
+```
+$ sudo apt install apache2 apache2-utils ssl-cert 
+$ sudo apt-get install libapache2-mod-wsgi
+$ sudo systemctl restart apache2
+$ sudo systemctl enable apache2
+
+Verify http://192.168.56.104/
+
+$ sudo vi /var/www/html/wsgi_test_script.py
+def application(environ,start_response):
+    status = '200 OK'
+    html = '<html>\n' \
+           '<body>\n' \
+           ' Hooray, mod_wsgi is working\n' \
+           '</body>\n' \
+           '</html>\n'
+    response_header = [('Content-type','text/html')]
+    start_response(status,response_header)
+    return [html]
+
+$ sudo vi /etc/apache2/conf-available/mod-wsgi.conf
+WSGIScriptAlias /test_wsgi /var/www/html/wsgi_test_script.py
+
+$ sudo a2enconf mod-wsgi
+$ sudo systemctl restart apache2
+
+$ sudo tail -f /var/log/apache2/error.log 
+
+Access http://192.168.56.104/test_wsgi
+```
+
