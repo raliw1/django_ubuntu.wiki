@@ -1,8 +1,9 @@
-## Installing latest django on Ubuntu 18.04 LTS
-* https://docs.djangoproject.com/en/3.0/intro/tutorial01/
-* https://www.digitalocean.com/community/tutorials/how-to-install-the-django-web-framework-on-ubuntu-18-04
+## Installing on Ubuntu 18.04 LTS Server
+* https://ubuntu.com/download/server/thank-you?version=18.04.4&architecture=amd64
 
 ## Install Django
+* https://docs.djangoproject.com/en/3.0/intro/tutorial01/
+* https://www.digitalocean.com/community/tutorials/how-to-install-the-django-web-framework-on-ubuntu-18-04
 ```
 $ sudo apt update
 $ sudo apt install -y python3-pip python3-dev libpq-dev
