@@ -5,11 +5,34 @@ $ sudo apt update
 $ sudo apt install -y python3-pip python3-dev libpq-dev
 $ django-admin --version
 
+$ cd
 $ django-admin startproject mysite
 
-
 Note: Put your code in some directory outside of the document root (/var/www/html).
-`
+
+mysite/
+    manage.py
+    mysite/
+        __init__.py
+        settings.py
+        urls.py
+        asgi.py
+        wsgi.py
+
+manage.py: A command-line utility that lets you interact with
+this Django project in various ways. 
+
+mysite/__init__.py: An empty file that tells Python that this directory
+should be considered a Python package.
+
+mysite/settings.py: Settings/configuration for this Django project.
+mysite/urls.py: The URL declarations for this Django project;
+a “table of contents” of your Django-powered site.
+
+
+
+
+
 
 
 
