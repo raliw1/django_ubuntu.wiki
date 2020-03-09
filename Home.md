@@ -1,12 +1,12 @@
-```
-18.04 LTS
+## Installing latest django on Ubuntu 18.04 LTS
+* https://docs.djangoproject.com/en/3.0/intro/tutorial01/
+* https://www.digitalocean.com/community/tutorials/how-to-install-the-django-web-framework-on-ubuntu-18-04
 
+```
 $ sudo apt update
 $ sudo apt install -y python3-pip python3-dev libpq-dev
+$ sudo apt install python3-django
 $ django-admin --version
-
-https://docs.djangoproject.com/en/3.0/intro/tutorial01/
-
 $ cd
 $ django-admin startproject mysite
 
