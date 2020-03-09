@@ -9,6 +9,7 @@ $ sudo apt install python3-django
 $ django-admin --version
 $ cd
 $ django-admin startproject mysite
+$ cd mysite
 
 Note: Put your code in some directory outside of the document root (/var/www/html).
 
@@ -38,7 +39,14 @@ mysite/asgi.py: An entry-point for ASGI-compatible web servers to
 mysite/wsgi.py: An entry-point for WSGI-compatible web servers to
   serve your project.
 
-$ python manage.py runserver
+---
+
+Edit mysite/settings.py :
+
+ALLOWED_HOSTS = [ "192.168.56.104" ]
+
+$ python3 manage.py runserver
+$ python3 manage.py runserver 0:8000
 $ curl http://localhost:8000
 
 we’ll create our poll app right next to your manage.py file so that it can
