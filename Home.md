@@ -5,6 +5,8 @@ $ sudo apt update
 $ sudo apt install -y python3-pip python3-dev libpq-dev
 $ django-admin --version
 
+https://docs.djangoproject.com/en/3.0/intro/tutorial01/
+
 $ cd
 $ django-admin startproject mysite
 
