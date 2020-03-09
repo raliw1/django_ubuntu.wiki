@@ -20,19 +20,21 @@ mysite/
         wsgi.py
 
 manage.py: A command-line utility that lets you interact with
-this Django project in various ways. 
+  this Django project in various ways. 
 
 mysite/__init__.py: An empty file that tells Python that this directory
-should be considered a Python package.
+  should be considered a Python package.
 
 mysite/settings.py: Settings/configuration for this Django project.
+
 mysite/urls.py: The URL declarations for this Django project;
-a “table of contents” of your Django-powered site.
+  a “table of contents” of your Django-powered site.
 
+mysite/asgi.py: An entry-point for ASGI-compatible web servers to
+  serve your project.
 
-
-
-
+mysite/wsgi.py: An entry-point for WSGI-compatible web servers to
+  serve your project.
 
 
 
