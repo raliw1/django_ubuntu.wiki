@@ -52,7 +52,8 @@ $ curl http://localhost:8000
 we’ll create our poll app right next to your manage.py file so that it can
 be imported as its own top-level module, rather than a submodule of mysite.
 
-$ python manage.py startapp polls
+$ cd; cd mysite
+$ python3 manage.py startapp polls
 
 polls/
     __init__.py
@@ -65,7 +66,36 @@ polls/
     views.py
 
 Create the following files:
+---
 $ cat polls/views.py
+from django.shortcuts import render
+
+# Create your views here.
+
+from django.http import HttpResponse
+
+
+def index(request):
+    return HttpResponse("Hello, world. You're at the polls index.")
+---
+$ cat polls/urls.py
+from django.urls import path
+
+from . import views
+
+urlpatterns = [
+    path('', views.index, name='index'),
+]
+---
+$ cat mysite/urls.py
+from django.contrib import admin
+from django.urls import include, path
+
+urlpatterns = [
+    path('polls/', include('polls.urls')),
+    path('admin/', admin.site.urls),
+]
+---
 
 
 
