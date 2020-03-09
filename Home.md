@@ -43,60 +43,13 @@ mysite/wsgi.py: An entry-point for WSGI-compatible web servers to
 
 Edit mysite/settings.py :
 
-ALLOWED_HOSTS = [ "192.168.56.104" ]
+ALLOWED_HOSTS = [ "192.168.56.104" ]    <-- IP of django server
 
 $ python3 manage.py runserver
 $ python3 manage.py runserver 0:8000
 $ curl http://localhost:8000
 
-we’ll create our poll app right next to your manage.py file so that it can
-be imported as its own top-level module, rather than a submodule of mysite.
-
-$ cd; cd mysite
-$ python3 manage.py startapp polls
-
-polls/
-    __init__.py
-    admin.py
-    apps.py
-    migrations/
-        __init__.py
-    models.py
-    tests.py
-    views.py
-
-Create the following files:
----
-$ cat polls/views.py
-from django.shortcuts import render
-
-# Create your views here.
-
-from django.http import HttpResponse
-
-
-def index(request):
-    return HttpResponse("Hello, world. You're at the polls index.")
----
-$ cat polls/urls.py
-from django.urls import path
-
-from . import views
-
-urlpatterns = [
-    path('', views.index, name='index'),
-]
----
-$ cat mysite/urls.py
-from django.contrib import admin
-from django.urls import include, path
-
-urlpatterns = [
-    path('polls/', include('polls.urls')),
-    path('admin/', admin.site.urls),
-]
----
-
-
-
 ```
+
+## Apache
+* https://docs.djangoproject.com/en/3.0/howto/deployment/wsgi/modwsgi/
