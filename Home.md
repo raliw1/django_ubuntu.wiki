@@ -36,10 +36,27 @@ mysite/asgi.py: An entry-point for ASGI-compatible web servers to
 mysite/wsgi.py: An entry-point for WSGI-compatible web servers to
   serve your project.
 
----
-
 $ python manage.py runserver
 $ curl http://localhost:8000
+
+we’ll create our poll app right next to your manage.py file so that it can
+be imported as its own top-level module, rather than a submodule of mysite.
+
+$ python manage.py startapp polls
+
+polls/
+    __init__.py
+    admin.py
+    apps.py
+    migrations/
+        __init__.py
+    models.py
+    tests.py
+    views.py
+
+Create the following files:
+$ cat polls/views.py
+
 
 
 ```
