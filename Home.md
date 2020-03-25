@@ -84,7 +84,7 @@ WSGIScriptAlias /test_wsgi /var/www/html/wsgi_test_script.py
 $ sudo a2enconf mod-wsgi
 $ sudo systemctl restart apache2
 
-$ sudo tail -f /var/log/apache2/error.log 
+$ sudo tail -f /var/log/apache2/access.log 
 
 Access http://192.168.56.104/test_wsgi
 ```
