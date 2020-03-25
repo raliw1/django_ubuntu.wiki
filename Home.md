@@ -55,8 +55,14 @@ $ curl http://localhost:8000
 Django app can run on its own but don't use `runserver` for a real site.
 Use Apache and mod_wsgi to get Django into production.
 
+
+### Apache with mod_wsgi
 * https://tecadmin.net/install-apache-mod-wsgi-on-ubuntu-18-04-bionic/
+* https://docs.djangoproject.com/en/3.0/topics/install/
 * https://docs.djangoproject.com/en/3.0/howto/deployment/wsgi/modwsgi/
+* `mod_wsgi` operates in one of two modes: embedded mode or daemon mode.
+  * In embedded mode, mod_wsgi is similar to mod_perl – it embeds Python within Apache and loads Python code into memory when the server starts. Code stays in memory throughout the life of an Apache process, which leads to significant performance gains over other server arrangements.
+  * In daemon mode, mod_wsgi spawns an independent daemon process that handles requests. The daemon process can run as a different user than the Web server, possibly leading to improved security. The daemon process can be restarted without restarting the entire Apache Web server, possibly making refreshing your codebase more seamless.
 
 ```
 $ sudo apt install apache2 apache2-utils ssl-cert 
