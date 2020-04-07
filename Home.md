@@ -2,6 +2,7 @@
 * https://ubuntu.com/download/server/thank-you?version=18.04.4&architecture=amd64
 ```
 make sure host resolves on DNS
+create /srv partition ?
 
 groupadd agp
 useradd -c "AGP User" -d /home/agp -m agp
