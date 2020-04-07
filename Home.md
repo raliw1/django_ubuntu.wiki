@@ -22,6 +22,9 @@ useradd -c "AGP User" -d /home/agp -m agp
 cd /usr/local/src
 git clone to /usr/local/src/InstallAGP
 vi InstallAGP/install.sh -> edit email addr
+
+chmod 700 InstallAGP/install.sh
+InstallAGP/install.sh
 ```
 
 ## Install Django
