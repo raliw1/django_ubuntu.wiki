@@ -1,5 +1,15 @@
 ## Installing on Ubuntu 18.04 LTS Server
 * https://ubuntu.com/download/server/thank-you?version=18.04.4&architecture=amd64
+```
+make sure host resolves on DNS
+
+groupadd agp
+useradd -c "AGP User" -d /home/agp -m agp
+
+cd /usr/local/src
+git clone to /usr/local/src/InstallAGP
+vi InstallAGP/install.sh -> edit email addr
+```
 
 ## Install Django
 * https://docs.djangoproject.com/en/3.0/intro/tutorial01/
