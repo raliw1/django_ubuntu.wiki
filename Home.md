@@ -9,6 +9,8 @@ iface enp0s8 inet static
 	address 192.168.56.101
 	netmask 255.255.255.0
 ```
+* scp AGP.tar.gz host:/tmp
+* run `install.sh`
 
 ## Installing on Ubuntu 18.04 LTS Server
 * https://ubuntu.com/download/server/thank-you?version=18.04.4&architecture=amd64
