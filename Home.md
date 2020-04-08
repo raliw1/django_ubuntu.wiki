@@ -2,6 +2,7 @@
 * create VM 1gb/15gb/NAT and Host-only interface
 * install o/s (include OpenSSH server so you can ssh into vm)
 * `hostnamectl set-hostname FQDN` and is resolvable in DNS or `/etc/hosts`
+* in `000-default.conf` add `ServerName FQDN`
 * create user "agp"
 * apt update
 ```
