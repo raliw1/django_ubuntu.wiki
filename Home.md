@@ -1,6 +1,7 @@
 ## Test on Ubuntu 16.04 Server on Virtualbox
 * create VM 1gb/15gb/NAT and Host-only interface
 * install o/s (include OpenSSH server so you can ssh into vm)
+* `hostnamectl set-hostname FQDN` and is resolvable in DNS or `/etc/hosts`
 * create user "agp"
 * apt update
 ```
