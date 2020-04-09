@@ -1,6 +1,6 @@
-## Ubuntu 18
+## Ubuntu 18.04 Server
 ```
-apt install python3-pip python3-venv apache2
+apt install python3-pip python3-venv apache2 openjdk-8-jdk
 pip3 install Django==2.2.7
 cd /opt
 wget https://archive.apache.org/dist/lucene/solr/8.3.1/solr-8.3.1.tgz
