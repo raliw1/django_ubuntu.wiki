@@ -1,7 +1,12 @@
-## Ubuntu 18.04 Server
+## Install AGP on Ubuntu 18.04 Server
 ```
+install Ubuntu 18.04 server
+create agp user/group
+
 apt install python3-pip python3-venv apache2 openjdk-8-jdk
 pip3 install Django==2.2.7
+
+export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64
 cd /opt
 wget https://archive.apache.org/dist/lucene/solr/8.3.1/solr-8.3.1.tgz
 tar xzf solr-8.3.1.tgz solr-8.3.1/bin/install_solr_service.sh --strip-components=2
@@ -9,9 +14,19 @@ bash ./install_solr_service.sh solr-8.3.1.tgz
 
 apt install postgresql python-psycopg2 libpq-dev
 
+Modify /usr/local/lib/python3.6/dist-packages/django/forms/boundfield.py
+Comment out line 93
+
+93c93
+<             #renderer=self.form.renderer,
+---
+>             renderer=self.form.renderer,
+
+Modify /usr/local/lib/python3.6/dist-packages/cache_utils/utils.py   <-- does not exist
+
+Copy agp app to `/var/www/html`
 
 ```
-
 
 
 ## Test on Ubuntu 16.04 Server on Virtualbox
