@@ -1,3 +1,19 @@
+## Ubuntu 18
+```
+apt install python3-pip python3-venv apache2
+pip3 install Django==2.2.7
+cd /opt
+wget https://archive.apache.org/dist/lucene/solr/8.3.1/solr-8.3.1.tgz
+tar xzf solr-8.3.1.tgz solr-8.3.1/bin/install_solr_service.sh --strip-components=2
+bash ./install_solr_service.sh solr-8.3.1.tgz
+
+apt install postgresql python-psycopg2 libpq-dev
+
+
+```
+
+
+
 ## Test on Ubuntu 16.04 Server on Virtualbox
 * create VM 1gb/15gb/NAT and Host-only interface
 * install o/s (include OpenSSH server so you can ssh into vm)
