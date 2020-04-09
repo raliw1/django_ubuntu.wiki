@@ -25,6 +25,9 @@ Comment out line 93
 Modify /usr/local/lib/python3.6/dist-packages/cache_utils/utils.py   <-- does not exist
 
 Copy agp app to `/var/www/html`
+su - agp
+cd /var/www/html/AGP
+pip3 install -r requirements.txt
 
 ```
 
